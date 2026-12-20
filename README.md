@@ -16,14 +16,6 @@ gif-maker/
 └── README.md
 ```
 
-## GitHub Pagesで公開する方法
-
-1. GitHubで新しいリポジトリを作成します（例：`gif-maker`）。
-2. このフォルダの中身（`index.html`、`css`、`js` など）をリポジトリにアップロードします。
-3. リポジトリの **Settings → Pages** を開きます。
-4. **Source** を「Deploy from a branch」、**Branch** を `main` / `(root)` にして保存します。
-5. 数分後に `https://あなたのユーザー名.github.io/gif-maker/` でアクセスできます。
-
 ## 使い方
 
 1. 「画像を選ぶ」で画像ファイルを選びます。
